@@ -1,0 +1,22 @@
+# build output
+build/
+*.o
+*.d
+*.a
+*.dSYM/
+
+# programs built in-tree by hand
+/shuttled
+/shuttle
+/shuttle-probe
+/shuttle-load
+/v6dump
+
+# benchmark output
+bench/out/
+
+# editors and OS
+.DS_Store
+*.swp
+.vscode/
+.idea/
